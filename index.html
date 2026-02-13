@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+     <div class="container">
+        <h3>Signup</h3>
+        <input type="email" id="signupEmail" placeholder="Enter your email">
+        <br>
+        <input type="password" id="signupPassword" placeholder="Enter your password">
+        <br>
+        <button class="button" onclick="signup()">Sign Up</button>
+        <p>already have an account?/ <a href="login.html">login</a></p>
+        </div>
+
+
+        <!-- sdk links -->
+
+        <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+        <!-- config & js file -->
+         <script src="config.js"></script>
+         <script src="form.js"></script>
+
+</body>
+</html>

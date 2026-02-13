@@ -1,0 +1,59 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #987ef7, #eef098, rgb(247, 158, 123), rgb(169, 253, 152));
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.app {
+  color: #292929;
+  width: 400px;
+  padding: 20px;
+  background: linear-gradient(35deg, #4315e9, #fdff84, rgb(253, 94, 31), rgb(129, 252, 105));
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+#ans-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#question {
+  text-align: center;
+}
+
+button {
+  margin: 5px 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+#ans-button button {
+  width: 100%;
+  max-width: 320px;
+  box-sizing: border-box;
+  margin: 0;
+  border: 1px solid rgb(66, 0, 66);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #292929;
+}
+
+#next-btn {
+  margin-top: 10px;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+

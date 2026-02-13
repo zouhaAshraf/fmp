@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #b6a3fa, #f5f7b5, rgb(253, 189, 164), rgb(192, 248, 181));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: linear-gradient(135deg, #4315e9, #fdff84, rgb(253, 94, 31), rgb(129, 252, 105));
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+.container h3 {
+    margin-bottom: 20px;
+    color: #292929;
+}
+
+.container input {
+    background: white;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid rgb(66, 0, 66);
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.container input:focus {
+    border-color: rgb(141, 2, 141);
+    box-shadow: 0 0 5px rgb(66, 0, 66);
+}
+
+.button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: rgb(141, 2, 141);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background:rgb(66, 0, 66);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btns {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: rgb(141, 2, 141);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btns:hover {
+    background: rgb(66, 0, 66);
+}
+
+p {
+    margin-top: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+p a {
+    color: rgb(141, 2, 141);
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+p a:hover {
+    text-decoration: underline;
+    color: rgb(66, 0, 66);
+}
+
